@@ -12,14 +12,6 @@ How to cite:
 
 A. Smith, E. Brown, A. Gannon, and F. Merat, "Enhancing Autonomous Satellite Communication Systems with Weather-Aware Scheduling and Reconfiguration." _2023 Cognitive Communications for Aerospace Applications Workshop (CCAA)_. IEEE, 2023.
 
-###  #betterposter
-
-[How to create a better research poster in less time (#betterposter Generation 1)](https://youtu.be/1RwJbhkCA58) by Dr. Mike Morrison - Templates https://osf.io/ef53g/
-
-[How to create a better research poster in less time (#betterposter Generation 2).](https://youtu.be/SYk29tnxASs) by Dr. Mike Morrison - Templates https://osf.io/6ua4k/
-
-https://github.com/LanaSina/better_poster_latex
-
 ## Links
 
 ### [Code](../..) on GitHub.com
@@ -43,6 +35,10 @@ https://github.com/LanaSina/better_poster_latex
 
 * [https://aws.amazon.com/free/](https://aws.amazon.com/free/?all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc&awsf.Free%20Tier%20Types=*all&awsf.Free%20Tier%20Categories=*all)
 
+### Case/CWRU logo
+
+* [Latest 2023](https://case.edu/brand/visual-identity/logos)
+
 ###  #betterposter
 
 [How to create a better research poster in less time (#betterposter Generation 1)](https://youtu.be/1RwJbhkCA58) by Dr. Mike Morrison - Templates https://osf.io/ef53g/
@@ -50,7 +46,3 @@ https://github.com/LanaSina/better_poster_latex
 [How to create a better research poster in less time (#betterposter Generation 2).](https://youtu.be/SYk29tnxASs) by Dr. Mike Morrison - Templates https://osf.io/6ua4k/
 
 https://github.com/LanaSina/better_poster_latex
-
-### Case/CWRU logo
-
-* [Latest 2023](https://case.edu/brand/visual-identity/logos)
