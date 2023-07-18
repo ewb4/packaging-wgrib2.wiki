@@ -19,6 +19,10 @@ pages={}
 }
 ````
 
+### Poster
+[PDF](https://github.com/ewb4/packaging-wgrib2/files/12079797/ewb-AASGlen2023-20230707.pdf)
+
+
 ## References
 
 A. Smith, E. Brown, A. Gannon, and F. Merat, "Enhancing Autonomous Satellite Communication Systems with Weather-Aware Scheduling and Reconfiguration." _2023 Cognitive Communications for Aerospace Applications Workshop (CCAA)_. IEEE, 2023.
