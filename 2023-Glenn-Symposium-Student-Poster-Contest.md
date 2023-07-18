@@ -6,7 +6,18 @@ _Abstract:_
 As mission communication needs continue to expand, agile scheduling techniques will need to augment complete pre-launch mission communication planning.  Prediction of potential atmospheric preclusions provides opportunities to increase throughput or reschedule important data transmission.  As part of the Amazon Sustainability Data Initiative, the National Oceanic and Atmospheric Administration (NOAA) freely provides Multi-Radar/Multi-Sensor System (MRMS) files.  However, the MRMS dataset consists of 100+ products in separate files produced every two minutes each containing over 24 million points for the continental United States.  This frequency and volume forces a data architecture design such that completion of analysis occurs while still relevant.  Composition of compute cloud functions (Lambda) containing the NOAA National Centers for Environmental Prediction reference tool, wgrib2, and accompanying Python binding provides a platform for integrating Amazon Web Services (AWS) event notifications from NOAA MRMS and application code for selection and manipulation of relevant data subsets.  The resulting containerized system provided a foundation for scalable serverless implementation.  As the number of groundstations expands, the total processing time is not expected to grow significantly.  Benefits are not constrained to data throughput but also can improve power budget and other systems on the spacecraft.
 
 How to cite:
-`insert LaTeX here`
+```
+@INPROCEEDINGS {NIMBUSposter,
+author={E. Wes Brown and Aaron Smith},
+doi={},
+booktitle={American Astronautical Society John Glenn Memorial Symposium},
+title={Poster: Supporting Weather-Aware Scheduling with NIMBUS},
+year={2023},
+month={July},
+volume={},
+pages={} 
+}
+````
 
 ## References
 
